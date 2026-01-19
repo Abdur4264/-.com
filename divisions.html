@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>বিভাগসমূহ • চাঁদাবাজ.com</title>
+
+  <!-- Noto Serif Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .page-wrap{padding:18px 0 60px}
+    .grid{
+      margin-top:16px;
+      display:grid;
+      grid-template-columns:repeat(4, minmax(0,1fr));
+      gap:12px;
+    }
+    @media (max-width: 980px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width: 520px){.grid{grid-template-columns:1fr}}
+
+    .div-btn{
+      position:relative;
+      border-radius:18px;
+      padding:16px 14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, filter .18s ease;
+    }
+    .div-btn:hover{
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: rgba(34,197,94,.25);
+      filter: saturate(1.06);
+    }
+    .div-btn:active{transform: translateY(-1px)}
+    .div-btn::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(400px 180px at 20% 10%, rgba(34,197,94,.20), transparent 55%),
+                  radial-gradient(420px 220px at 90% 20%, rgba(96,165,250,.22), transparent 60%);
+      opacity:.9;
+      pointer-events:none;
+    }
+    .div-btn > *{position:relative}
+    .div-name{font-weight:900;font-size:18px}
+    .div-sub{margin-top:6px;color:var(--muted);font-size:12.5px;line-height:1.6}
+    .div-arrow{margin-top:12px;display:inline-flex;gap:8px;align-items:center;font-weight:900}
+    .pill{
+      display:inline-flex;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      font-weight:900;
+      background: rgba(96,165,250,.10);
+      border: 1px solid rgba(96,165,250,.18);
+      color: rgba(238,242,255,.88);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">চ</div>
+        <div class="brand-text">
+          <div class="brand-title">চাঁদাবাজ.com</div>
+          <div class="brand-subtitle">সচেতনতা • তথ্য সংগ্রহ • যাচাই করে প্রকাশ</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">হোম</a>
+        <a class="nav-link" href="report.html">চাঁদাবাজদের তথ্য দিন</a>
+        <a class="nav-link active" href="divisions.html">এলাকা অনুযায়ী দেখুন</a>
+      </nav>
+    </div>
+
+    <div class="justice-bar" aria-label="হাদি হত্যার বিচার চাই">
+      <div class="justice-track">
+        <span>হাদি হত্যার বিচার চাই</span><span>হাদি হত্যার বিচার চাই</span><span>হাদি হত্যার বিচার চাই</span>
+        <span>হাদি হত্যার বিচার চাই</span><span>হাদি হত্যার বিচার চাই</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-wrap">
+    <section class="card" style="padding:18px;">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h1 class="h1" style="font-size:22px;margin:0;">বিভাগ নির্বাচন করুন</h1>
+          <p class="muted" style="margin:8px 0 0;">
+            যে বিভাগের তালিকা দেখতে চান, সেটিতে ক্লিক করুন। প্রতিটি বিভাগে আলাদা পেজ থাকবে।
+          </p>
+        </div>
+        <span class="pill">৮টি বিভাগ • আলাদা পেজ</span>
+      </div>
+
+      <div class="grid">
+        <a class="div-btn" href="dhaka.html">
+          <div class="div-name">ঢাকা</div>
+          <div class="div-sub">ঢাকা বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="ctg.html">
+          <div class="div-name">চট্টগ্রাম</div>
+          <div class="div-sub">চট্টগ্রাম বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="rajshahi.html">
+          <div class="div-name">রাজশাহী</div>
+          <div class="div-sub">রাজশাহী বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="khulna.html">
+          <div class="div-name">খুলনা</div>
+          <div class="div-sub">খুলনা বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="barishal.html">
+          <div class="div-name">বরিশাল</div>
+          <div class="div-sub">বরিশাল বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="sylhet.html">
+          <div class="div-name">সিলেট</div>
+          <div class="div-sub">সিলেট বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="rangpur.html">
+          <div class="div-name">রংপুর</div>
+          <div class="div-sub">রংপুর বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+
+        <a class="div-btn" href="mymensingh.html">
+          <div class="div-name">ময়মনসিংহ</div>
+          <div class="div-sub">ময়মনসিংহ বিভাগের চাঁদাবাজদের তালিকা</div>
+          <div class="div-arrow">দেখুন →</div>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

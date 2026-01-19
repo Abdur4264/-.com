@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>তথ্য দিন • চাঁদাবাজ.com</title>
+
+  <!-- Noto Serif Bengali -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Same CSS as homepage -->
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Page-specific polish (keeps your global style.css untouched) */
+    .page-wrap{padding:18px 0 60px}
+    .form-grid{display:grid;grid-template-columns:1fr .55fr;gap:16px;margin-top:18px}
+    @media (max-width: 980px){.form-grid{grid-template-columns:1fr}}
+
+    .card-pad{padding:18px}
+    .h1-sm{margin:0;font-size:22px;font-weight:900;line-height:1.2}
+    .desc{margin:10px 0 0;color:var(--muted);line-height:1.75;font-size:15px}
+    .safe-box{
+      margin-top:14px;
+      padding:12px 12px;
+      border-radius:16px;
+      background: rgba(34,197,94,.10);
+      border:1px solid rgba(34,197,94,.20);
+      color: rgba(238,242,255,.86);
+      line-height:1.7;
+      font-size:13px;
+    }
+    .warn-box{
+      margin-top:12px;
+      padding:12px 12px;
+      border-radius:16px;
+      background: rgba(239,68,68,.10);
+      border:1px solid rgba(239,68,68,.18);
+      color: rgba(238,242,255,.82);
+      line-height:1.7;
+      font-size:13px;
+    }
+    .form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+    .iframe-wrap{
+      overflow:hidden;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.06);
+      box-shadow: var(--shadow2);
+    }
+    iframe{
+      width:100%;
+      height:980px;
+      border:0;
+      display:block;
+      background:#fff;
+    }
+    @media (max-width:520px){
+      iframe{height:1080px}
+    }
+    .tiny{margin-top:10px;color:rgba(238,242,255,.62);font-size:12px;line-height:1.6}
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size:12px;
+      padding:2px 8px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: rgba(238,242,255,.72);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Same header style as homepage -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark">চ</div>
+        <div class="brand-text">
+          <div class="brand-title">চাঁদাবাজ.com</div>
+          <div class="brand-subtitle">সচেতনতা • তথ্য সংগ্রহ • যাচাই করে প্রকাশ</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link" href="index.html">হোম</a>
+        <a class="nav-link active" href="report.html">চাঁদাবাজদের তথ্য দিন</a>
+        <a class="nav-link" href="divisions.html">এলাকা অনুযায়ী দেখুন</a>
+      </nav>
+    </div>
+
+    <!-- Sliding justice bar -->
+    <div class="justice-bar" aria-label="হাদি হত্যার বিচার চাই">
+      <div class="justice-track">
+        <span>হাদি হত্যার বিচার চাই</span>
+        <span>হাদি হত্যার বিচার চাই</span>
+        <span>হাদি হত্যার বিচার চাই</span>
+        <span>হাদি হত্যার বিচার চাই</span>
+        <span>হাদি হত্যার বিচার চাই</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-wrap">
+    <section class="form-grid">
+      <!-- Left: Explanation + CTA -->
+      <article class="card card-pad">
+        <h1 class="h1-sm">চাঁদাবাজদের তথ্য দিন</h1>
+        <p class="desc">
+          নিচে দেয়া গুগল ফর্মে   আপনার জানা তথ্য দিন। আপনার দেওয়া তথ্য <b>সরাসরি পাবলিক হবে না</b> প্রথমে যাচাই করা হবে,
+          তারপর এপ্রুভ হলে তালিকায় যুক্ত হবে।
+        </p>
+
+        <div class="safe-box">
+          <b>গোপনীয়তা:</b> আপনার পরিচয় প্রকাশ করা হবে না। 
+        </div>
+
+        <div class="warn-box">
+          <b>সতর্কতা:</b> মিথ্যা/ভিত্তিহীন অভিযোগ, কুৎসা বা কারও নিরাপত্তা ঝুঁকিতে ফেলে এমন তথ্য আমরা প্রকাশ করবো না।
+          তথ্য যত নির্ভুল হবে (স্থান/সময়/বিবরণ/প্রমাণ), যাচাই তত সহজ হবে।
+        </div>
+
+        <div class="form-actions">
+          <a class="btn btn-primary" id="openFormBtn" href="#" target="_blank" rel="noopener">
+            🔗 ফর্ম নতুন ট্যাবে খুলুন <span class="btn-arrow">↗</span>
+          </a>
+
+          <a class="btn btn-ghost" href="divisions.html">
+            এপ্রুভড তালিকা দেখুন <span class="btn-arrow">→</span>
+          </a>
+
+          <a class="btn btn-ghost" href="index.html">
+            হোমে ফিরে যান <span class="btn-arrow">→</span>
+          </a>
+        </div>
+
+        <p class="tiny">
+          <span class="kbd">টিপস</span>
+          যদি আপনার ফোনে ফর্মটি ছোট দেখায়, “ফর্ম নতুন ট্যাবে খুলুন” বাটনে চাপ দিন।
+        </p>
+      </article>
+
+      <!-- Right: Embed form -->
+      <aside class="iframe-wrap" aria-label="Google Form">
+        <iframe id="formFrame" title="চাঁদাবাজ রিপোর্ট ফর্ম" loading="lazy"></iframe>
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    // Your Google Form link (base)
+    const FORM_VIEW =
+      "https://docs.google.com/forms/d/e/1FAIpQLSfdh94EVYV0IrnSV6Hz-DgYpivDq4uPqrDLptB82wzsWRwPkQ/viewform";
+
+    // Embedded version
+    const FORM_EMBED =
+      "https://docs.google.com/forms/d/e/1FAIpQLSfdh94EVYV0IrnSV6Hz-DgYpivDq4uPqrDLptB82wzsWRwPkQ/viewform?embedded=true";
+
+    document.getElementById("openFormBtn").href = FORM_VIEW;
+    document.getElementById("formFrame").src = FORM_EMBED;
+  </script>
+</body>
+</html>
